@@ -106,3 +106,58 @@ if (enrollmentForm) {
     }
   });
 }
+
+
+
+
+
+// ==========================================
+// KTTI OFFICIAL NOTICE POPUP
+// ==========================================
+
+const kttiNotice = document.getElementById("ktti-notice");
+
+if (kttiNotice) {
+
+  const closeButtons =
+    kttiNotice.querySelectorAll("[data-close-notice]");
+
+  let dismissed = false;
+
+  try {
+    dismissed =
+      sessionStorage.getItem("ktti-notice-dismissed") === "true";
+  } catch (error) {
+    console.warn("Notice storage unavailable.");
+  }
+
+  // Automatically display the notice
+  if (!dismissed) {
+    kttiNotice.hidden = false;
+    document.body.classList.add("notice-open");
+  }
+
+  // Close popup
+  function closeKttiNotice() {
+    kttiNotice.hidden = true;
+    document.body.classList.remove("notice-open");
+
+    try {
+      sessionStorage.setItem("ktti-notice-dismissed", "true");
+    } catch (error) {
+      console.warn("Could not save notice dismissal.");
+    }
+  }
+
+  // X and Close Notice buttons
+  closeButtons.forEach(button => {
+    button.addEventListener("click", closeKttiNotice);
+  });
+
+  // Escape key
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && !kttiNotice.hidden) {
+      closeKttiNotice();
+    }
+  });
+}
