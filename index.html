@@ -99,5 +99,73 @@
     </div>
     <script src="assets/vendor/email.min.js"></script>
     <script src="site.js"></script>
+    
+<!-- KTTI OFFICIAL NOTICE POPUP -->
+
+<div class="notice-overlay" id="ktti-notice" hidden>
+
+  <div class="notice-window"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="notice-title">
+
+    <div class="notice-header">
+
+      <div class="notice-heading">
+
+        <img src="Logo.png"
+             alt="KTTI Logo"
+             class="notice-logo">
+
+        <div>
+          <h2 id="notice-title">Official KTTI Notice</h2>
+          <p>Kathmandu Technical Training Institute Pvt. Ltd.</p>
+        </div>
+
+      </div>
+
+      <button class="notice-close"
+              type="button"
+              aria-label="Close notice"
+              data-close-notice>
+        &times;
+      </button>
+
+    </div>
+
+    <div class="notice-label">
+      Official Institute Announcement
+    </div>
+
+    <iframe
+      class="notice-pdf"
+      src="ktti-notice.pdf#toolbar=1&view=FitH"
+      title="Official KTTI Notice"
+      loading="eager">
+    </iframe>
+
+    <div class="notice-footer">
+
+      <a class="notice-open-pdf"
+         href="ktti-notice.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Open PDF separately ↗
+      </a>
+
+      <button class="notice-dismiss"
+              type="button"
+              data-close-notice>
+        Close Notice
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- END KTTI NOTICE POPUP -->
+
   </body>
 </html>
