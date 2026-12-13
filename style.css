@@ -195,3 +195,237 @@ h3 { font-size: 1.15rem; }
     height: auto;
     display: block;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   KTTI OFFICIAL NOTICE POPUP
+   ========================================== */
+
+body.notice-open {
+  overflow: hidden;
+}
+
+.notice-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, .86);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+}
+
+.notice-overlay[hidden] {
+  display: none !important;
+}
+
+.notice-window {
+  width: min(760px, 100%);
+  max-height: 94vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: var(--text);
+  background: #0e121a;
+  border: 1px solid rgba(246, 190, 56, .3);
+  border-radius: 18px;
+  box-shadow: 0 25px 90px rgba(0, 0, 0, .7);
+  animation: notice-appear .3s ease;
+}
+
+@keyframes notice-appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.notice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.notice-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.notice-logo {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+}
+
+.notice-heading h2 {
+  font-size: 17px;
+}
+
+.notice-heading p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.notice-close {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  color: var(--text);
+  background: rgba(255,255,255,.05);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.notice-close:hover {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.notice-label {
+  padding: 12px 22px 8px;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.notice-pdf {
+  display: block;
+  width: 100%;
+  height: min(66vh, 650px);
+  min-height: 300px;
+  border: 0;
+  background: white;
+}
+
+.notice-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  border-top: 1px solid var(--line);
+}
+
+.notice-open-pdf {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.notice-open-pdf:hover {
+  text-decoration: underline;
+}
+
+.notice-dismiss {
+  padding: 11px 22px;
+  color: #17130a;
+  background: var(--gold);
+  border: none;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.notice-dismiss:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .notice-overlay {
+    padding: 8px;
+  }
+
+  .notice-window {
+    max-height: 96vh;
+    border-radius: 13px;
+  }
+
+  .notice-header {
+    padding: 12px;
+  }
+
+  .notice-heading {
+    gap: 9px;
+  }
+
+  .notice-logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .notice-heading h2 {
+    font-size: 14px;
+  }
+
+  .notice-heading p {
+    font-size: 10px;
+  }
+
+  .notice-label {
+    padding: 10px 14px 7px;
+  }
+
+  .notice-pdf {
+    height: 68vh;
+    min-height: 250px;
+  }
+
+  .notice-footer {
+    padding: 11px;
+  }
+
+  .notice-dismiss {
+    padding: 10px 16px;
+  }
+}
