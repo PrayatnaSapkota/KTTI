@@ -1,101 +1,229 @@
+
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Announcements | KTTI</title>
-    <meta name="description" content="Official announcements from Kathmandu Technical Training Institute." />
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="site-header" id="site-header"><div class="container nav-wrap"><a class="brand" href="index.html">K<span>T</span>TI</a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="index.html#courses">Courses</a><a class="active" href="announcements.html">Announcements</a><a href="gallery.html">Gallery</a><a href="index.html#founder">Founder</a><a href="index.html#contact">Contact</a></nav><button class="button button-small" type="button" data-open-enroll>Enroll Now</button></div></header>
-    <main>
-      <div class="container page-head"><p class="eyebrow">Official Notices</p><h1>Announcements</h1><p>Institute updates and intake dates.</p></div>
-      <section class="section"><div class="container">
-        <!--
-          TO ADD AN ANNOUNCEMENT:
-          Copy the card below, paste it above the empty card, and change the date/title/text.
-          Example:
-          <article class="card announcement-card"><span class="announcement-date">06 August 2026</span><h2>New announcement title</h2><p>Write your announcement here.</p></article>
-        -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Announcements | KTTI</title>
+  <meta name="description" content="Official announcements from Kathmandu Technical Training Institute." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="index.html">K<span>T</span>TI</a>
+
+      <button class="menu-toggle" type="button"
+        aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#courses">Courses</a>
+        <a class="active" href="announcements.html">Announcements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <button class="button button-small" type="button" data-open-enroll>
+        Enroll Now
+      </button>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <div class="container page-head">
+      <p class="eyebrow">Official Notices</p>
+      <h1>Announcements</h1>
+      <p>Institute updates and intake dates.</p>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
         <div class="announcement-list">
-          <!-- Add new announcement cards here. Newest cards should go first. -->
-        </div>
-        <div class="card empty"><div class="empty-icon">&#9670;</div><h2>No announcements at this time</h2><p>Please check back soon for updates regarding our training programs and intake dates.</p></div>
-      </div></section>
-    </main>
-    <footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html">K<span>T</span>TI</a><p>Building Skilled Professionals for a Better Tomorrow.<br />Practical training for real-world opportunities.</p></div><div><h3>Quick Links</h3><a href="index.html#about">About Us</a><a href="index.html#courses">Training Programs</a><a href="announcements.html">Announcements</a><a href="gallery.html">Gallery</a></div><div><h3>Location</h3><p>Kathmandu Technical Training Institute Pvt. Ltd.</p><p>Kathmandu, Nepal</p></div></div><div class="container footer-bottom">&copy; <span data-year></span> Kathmandu Technical Training Institute Pvt. Ltd. All rights reserved.</div></footer>
-    <div class="enroll-modal" id="enroll-modal" hidden role="dialog" aria-modal="true" aria-labelledby="enroll-title"><div class="modal-card"><button class="dialog-close" type="button" data-close-enroll aria-label="Close enrollment form">&times;</button><p class="eyebrow">Start your journey</p><h2 id="enroll-title">Express your interest</h2><p class="dialog-copy">Fill in your details and we&rsquo;ll reach out once enrollment opens for your chosen program.</p><form data-enroll-form><label for="student-name">Full name</label><input id="student-name" name="from_name" required placeholder="Your full name" /><label for="student-email">Email</label><input id="student-email" type="email" name="reply_to" required placeholder="your@email.com" /><label for="student-phone">Phone number</label><input id="student-phone" name="phone" placeholder="+977 98XXXXXXXX" /><label for="student-course">Course of interest</label><select id="student-course" name="course" required><option value="" selected disabled>Select a course</option><option>Mobile Repair Training</option><option>Electrical Training</option><option>Tailoring Training</option><option>Not sure yet</option></select><label for="student-message">Message</label><textarea id="student-message" name="message" rows="4" placeholder="Any questions or additional information"></textarea><button class="button" type="submit" data-submit-enroll>Submit Interest</button><p class="form-status" data-form-status role="status"></p></form></div></div>
 
-<!-- KTTI OFFICIAL NOTICE POPUP -->
+          <!--
+          ==========================================
+          HOW TO ADD A NEW ANNOUNCEMENT
+          ==========================================
 
-<div class="notice-overlay" id="ktti-notice" hidden>
+          1. Copy the announcement article below.
+          2. Paste it at the TOP of announcement-list.
+          3. Change the date, title and description.
+          4. Save the file.
 
-  <div class="notice-window"
-       role="dialog"
-       aria-modal="true"
-       aria-labelledby="notice-title">
+          Always put the NEWEST announcement FIRST.
 
-    <div class="notice-header">
+          If you want to attach a PDF, use:
 
-      <div class="notice-heading">
+          <a href="your-file.pdf" target="_blank"
+             rel="noopener noreferrer" class="button">
+            View Official Notice
+          </a>
 
-        <img src="Logo.png"
-             alt="KTTI Logo"
-             class="notice-logo">
+          ==========================================
+          -->
 
-        <div>
-          <h2 id="notice-title">Official KTTI Notice</h2>
-          <p>Kathmandu Technical Training Institute Pvt. Ltd.</p>
+
+          <!-- CURRENT OFFICIAL NOTICE-1 -->
+<article class="card announcement-card">
+
+  <span class="announcement-date">14 December 2026</span>
+
+  <h2>Official Institute Notice</h2>
+
+  <p>
+    Kathmandu Technical Training Institute Pvt. Ltd.
+    has published an official institute notice.
+    Please review the document for complete information.
+  </p>
+
+  <a href="ktti-notice.pdf"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="button">
+    View Official Notice ↗
+  </a>
+
+</article>
+
+          <!-- ADD FUTURE ANNOUNCEMENTS ABOVE THIS LINE -->
+
+
+          <!-- EXAMPLE ANNOUNCEMENT FORMAT:
+
+          <article class="card announcement-card">
+            <span class="announcement-date">06 August 2026</span>
+            <h2>New announcement title</h2>
+            <p>Write your announcement here.</p>
+          </article>
+
+          -->
+
+
         </div>
 
       </div>
+    </section>
 
-      <button class="notice-close"
-              type="button"
-              aria-label="Close notice"
-              data-close-notice>
+  </main>
+
+
+  <footer class="site-footer">
+
+    <div class="container footer-grid">
+
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          K<span>T</span>TI
+        </a>
+
+        <p>
+          Building Skilled Professionals for a Better Tomorrow.<br />
+          Practical training for real-world opportunities.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html#about">About Us</a>
+        <a href="index.html#courses">Training Programs</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="gallery.html">Gallery</a>
+      </div>
+
+      <div>
+        <h3>Location</h3>
+        <p>Kathmandu Technical Training Institute Pvt. Ltd.</p>
+        <p>Kathmandu, Nepal</p>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      &copy; <span data-year></span>
+      Kathmandu Technical Training Institute Pvt. Ltd.
+      All rights reserved.
+    </div>
+
+  </footer>
+
+
+  <!-- ENROLLMENT MODAL -->
+
+  <div class="enroll-modal" id="enroll-modal"
+       hidden role="dialog" aria-modal="true"
+       aria-labelledby="enroll-title">
+
+    <div class="modal-card">
+
+      <button class="dialog-close" type="button"
+        data-close-enroll aria-label="Close enrollment form">
         &times;
       </button>
 
+      <p class="eyebrow">Start your journey</p>
+
+      <h2 id="enroll-title">Express your interest</h2>
+
+      <p class="dialog-copy">
+        Fill in your details and we'll reach out once enrollment
+        opens for your chosen program.
+      </p>
+
+      <form data-enroll-form>
+
+        <label for="student-name">Full name</label>
+        <input id="student-name" name="from_name"
+          required placeholder="Your full name" />
+
+        <label for="student-email">Email</label>
+        <input id="student-email" type="email" name="reply_to"
+          required placeholder="your@email.com" />
+
+        <label for="student-phone">Phone number</label>
+        <input id="student-phone" name="phone"
+          placeholder="+977 98XXXXXXXX" />
+
+        <label for="student-course">Course of interest</label>
+        <select id="student-course" name="course" required>
+          <option value="" selected disabled>Select a course</option>
+          <option>Mobile Repair Training</option>
+          <option>Electrical Training</option>
+          <option>Tailoring Training</option>
+          <option>Not sure yet</option>
+        </select>
+
+        <label for="student-message">Message</label>
+        <textarea id="student-message" name="message"
+          rows="4" placeholder="Any questions or additional information"></textarea>
+
+        <button class="button" type="submit" data-submit-enroll>
+          Submit Interest
+        </button>
+
+        <p class="form-status" data-form-status role="status"></p>
+
+      </form>
+
     </div>
-
-    <div class="notice-label">
-      Official Institute Announcement
-    </div>
-
-    <iframe
-      class="notice-pdf"
-      src="ktti-notice.pdf#toolbar=1&view=FitH"
-      title="Official KTTI Notice"
-      loading="eager">
-    </iframe>
-
-    <div class="notice-footer">
-
-      <a class="notice-open-pdf"
-         href="ktti-notice.pdf"
-         target="_blank"
-         rel="noopener noreferrer">
-        Open PDF separately ↗
-      </a>
-
-      <button class="notice-dismiss"
-              type="button"
-              data-close-notice>
-        Close Notice
-      </button>
-
-    </div>
-
   </div>
 
-</div>
 
-<!-- END KTTI NOTICE POPUP -->
-    <script src="assets/vendor/email.min.js"></script>
-    <script src="site.js"></script>
-    
-  </body>
+  <script src="assets/vendor/email.min.js"></script>
+  <script src="site.js"></script>
+
+</body>
 </html>
